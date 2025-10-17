@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Escritor Ecológico Rápido ✍️</title>
+    <link rel="stylesheet" href="typing_game_final_style_inline.css"> 
+</head>
+<body>
+    <div id="juego-contenedor">
+        <h1>¡Escribe y Salva el Planeta! 🌍</h1>
+        
+        <div id="marcadores">
+            <p>Puntuación: <span id="puntuacion">0</span></p>
+            <p id="tiempo-display">Tiempo: <span id="tiempo-restante">15</span>s</p>
+        </div>
+
+        <div id="area-desafio">
+            <p>Frase a escribir:</p>
+            <h2 id="frase-objetivo">Presiona INICIAR</h2>
+            
+            <div id="escritura-y-boton">
+                <input type="text" id="campo-escritura" placeholder="Empieza a escribir aquí..." disabled>
+                <button id="boton-verificar" disabled>VERIFICAR ✔️</button>
+            </div>
+        </div>
+
+        <p id="feedback-mensaje"></p>
+
+        <button id="iniciar-juego">INICIAR JUEGO</button>
+    </div>
+
+    <script src="typing_game_final_script_AGUA.js"></script>
+</body>
+</html>
